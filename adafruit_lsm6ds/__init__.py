@@ -205,7 +205,6 @@ class LSM6DS:
     _func_enable = RWBit(_LSM6DS_CTRL10_C, 2)
     _mem_bank = RWBit(_LSM6DS_FUNC_CFG_ACCESS, 7)
     _mlc_status = ROBit(_LSM6DS_MLC_STATUS, 0)
-    _i3c_disable = RWBit(_LSM6DS_CTRL9_XL, 0)
     _block_data_enable = RWBit(_LSM6DS_CTRL3_C, 4)
     _route_int1 = RWBit(_LSM6DS_MLC_INT1, 0)
     _tap_latch = RWBit(_LSM6DS_TAP_CFG0, 0)

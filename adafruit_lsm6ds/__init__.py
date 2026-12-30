@@ -215,6 +215,7 @@ class LSM6DS:
     """The number of steps detected by the pedometer. You must enable with `pedometer_enable`
     before calling. Use ``pedometer_reset`` to reset the number of steps"""
     CHIP_ID = None
+    _temperature_sensitivity = _TEMPERATURE_SENSITIVITY
 
     def __init__(
         self, i2c_bus: I2C, address: int = LSM6DS_DEFAULT_ADDRESS, ucf: str = None
@@ -397,7 +398,7 @@ class LSM6DS:
 
         temp = self._raw_temp_data[0]
 
-        return temp / _TEMPERATURE_SENSITIVITY + _TEMPERATURE_OFFSET
+        return temp / self._temperature_sensitivity + _TEMPERATURE_OFFSET
 
     def _set_embedded_functions(self, enable, emb_ab=None):
         """Enable/disable embedded functions - returns prior settings when disabled"""

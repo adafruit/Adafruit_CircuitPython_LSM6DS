@@ -43,3 +43,5 @@ class LSM6DS33(LSM6DS):
     """
 
     CHIP_ID = 0x69
+    # LSM6DS33 datasheet (DocID027423 Rev 4) Table 5: 16 LSB per degree C
+    _temperature_sensitivity = 16

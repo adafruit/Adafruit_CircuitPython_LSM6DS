@@ -435,7 +435,7 @@ class LSM6DS:
         self._i3c_disable = 1
 
         # Enable Block Data Update
-        self._block_data_enable = 1
+        self._bdu = 1
 
         # Route signals on interrupt pin 1
         self._mem_bank = 1
